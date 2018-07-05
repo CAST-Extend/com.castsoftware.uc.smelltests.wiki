@@ -1,0 +1,1 @@
+Smell Tests for Onboarding Version 1.0.2
