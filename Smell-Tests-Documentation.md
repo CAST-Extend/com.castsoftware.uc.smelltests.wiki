@@ -1,13 +1,26 @@
 Welcome to the com.castsoftware.uc.smelltests wiki!
 
-What are the Smell Tests? Smell Tests are a collection of tests to be executed after Transaction Configuration is completed. There are two specific smell test checks plus other checks useful for a second level of investigation. The detail for all these checks are explained below.
+# **Description**
 
-How does it connect? Smell tests are now re written as a User Community Extension and will run automatically if the extension has been installed.
+## What are the Smell Tests? 
+Smell Tests are a collection of tests to be executed after Transaction Configuration is completed. There are two specific smell test checks plus other checks useful for a second level of investigation. The detail for all these checks are explained below.
 
-How to Operate? Installing the extension on your schema was run the smell tests and the executionalry report will be available in the reports section of the AIP
+## In what situation should you install this extension?
+If you would like to know the completeness of your onboarding, then it is highly recommended to run the smell tests. So, to automate the running of smell tests, this extension must be installed so you can view the results immediately after your scan and available in the reports section of the AIP
 
-AIP versions supported? 8.3 and above
+## How does it connect? 
+Smell tests are now re written as a User Community Extension and will run automatically if the extension has been installed.
 
+## How to Operate? 
+Installing the extension on your schema was run the smell tests and the executionalry report will be available in the reports section of the AIP
+
+## AIP versions supported? 
+8.3 and above
+
+## Dependencies with other extensions
+This extension does not have any dependency on any other extension
+
+## Detailed Description
 Smell Tests Empty Transaction Ratio This ratio is calculated by comparing non-empty transactions with total transaction. The ratio should be as high as possible, however not all entry points contribute to beginning of transaction hence having some empty transactions is normal. Classic example includes some VB 6 (or vb.net) controls created for the purpose of templates and controls inheriting them contribute to transaction entry points. Considering such scenario, it may be fair to say the expected ratio % to be more than 90% however the possibility of 20% empty transactions would not be uncommon. Concerned should be raised if the ratio falls below 70% and investigated to validate the cause. The ratio is calculated directly from TCC tables. RAG Status
 
 RED >=30% AMBER >=10% and <30% of Empty Transactions GREEN >0% and <10% of Empty Transactions Compute Value 1: Count of Empty Transactions Compute Value 2: Count of All Transactions Exclusions and Considerations None
